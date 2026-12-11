@@ -27,7 +27,7 @@ The application provides an interactive interface built with Tkinter and stores 
 ```text
 Smart-Flashcards/
 │
-├── main.py
+├── tk.py
 ├── cards.json
 └── README.md
 ```
@@ -50,7 +50,7 @@ cd Smart-Flashcards
 4. Run the application:
 
 ```bash
-python main.py
+python tk.py
 ```
 
 **Note:** Tkinter is included with many standard Python installations. If it is unavailable, install the appropriate Tk support for your Python environment.
