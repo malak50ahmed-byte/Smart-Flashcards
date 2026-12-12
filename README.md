@@ -1,5 +1,16 @@
 # Smart-Flashcards
 A Python desktop flashcard application built with Tkinter and JSON.
+## 🚀 Download & Try Smart Flashcards
+
+Want to try the application?
+
+**[Download Smart Flashcards – Latest Version](../../releases/latest)**
+
+1. Download the application files.
+2. Keep `SF.exe` and `cards.json` in the same folder.
+3. Double-click `SF.exe` to launch the application.
+
+**Platform:** Windows
 # Smart Flashcards App 🧠
 
 A simple Python desktop application that helps users create flashcards, practice questions, and track their scores.
